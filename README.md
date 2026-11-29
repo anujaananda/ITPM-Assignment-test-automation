@@ -11,10 +11,10 @@ The automation uses **Playwright** with Python to:
 - Compare with expected output and mark status (Pass/Fail)
 
 ## 📁 Repository Structure
-├── IT23808966_test_automation.py
-├── IT23808966_Assignment 1 - Test cases.xlsx
-├── IT23808966_requirements.txt
-└── IT23808966_README.md
+├── test_automation.py
+├── Assignment 1 - Test cases.xlsx
+├── requirements.txt
+└── README.md
 
 ## 🛠️ Prerequisites
 - **Python 3.11 or 3.12** installed ([python.org](https://python.org))
